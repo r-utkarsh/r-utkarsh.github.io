@@ -198,6 +198,45 @@
   ],
   "repos": [
     {
+      "name": "revenant",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "archived": false,
+      "topics": [],
+      "homepage": null,
+      "url": "https://github.com/r-utkarsh/revenant",
+      "created_at": "2026-11-23T05:21:50Z",
+      "pushed_at": "2026-12-01T17:10:58Z",
+      "slug": "revenant"
+    },
+    {
+      "name": "bookwell",
+      "description": "",
+      "language": "Java",
+      "stars": 0,
+      "archived": false,
+      "topics": [],
+      "homepage": "https://bookwell-ruddy.vercel.app",
+      "url": "https://github.com/r-utkarsh/bookwell",
+      "created_at": "2026-10-30T09:27:07Z",
+      "pushed_at": "2026-12-01T10:08:08Z",
+      "slug": "bookwell"
+    },
+    {
+      "name": "interviewPrepPlatform",
+      "description": "",
+      "language": "Java",
+      "stars": 0,
+      "archived": false,
+      "topics": [],
+      "homepage": null,
+      "url": "https://github.com/r-utkarsh/interviewPrepPlatform",
+      "created_at": "2026-11-02T15:07:57Z",
+      "pushed_at": "2026-12-01T09:51:01Z",
+      "slug": "interviewprepplatform"
+    },
+    {
       "name": "Leetcode-Submissions",
       "description": "Solutions and analysis for 350+ LeetCode problems in Java and C++",
       "language": "Java",
@@ -207,7 +246,7 @@
       "homepage": null,
       "url": "https://github.com/r-utkarsh/Leetcode-Submissions",
       "created_at": "2026-08-10T03:14:21Z",
-      "pushed_at": "2026-11-30T09:01:03Z",
+      "pushed_at": "2026-12-01T07:37:29Z",
       "slug": "leetcode-submissions"
     },
     {
@@ -220,21 +259,8 @@
       "homepage": null,
       "url": "https://github.com/r-utkarsh/r-utkarsh.github.io",
       "created_at": "2026-10-15T17:45:14Z",
-      "pushed_at": "2026-11-29T08:49:37Z",
+      "pushed_at": "2026-11-30T09:54:48Z",
       "slug": "r-utkarsh.github.io"
-    },
-    {
-      "name": "revenant",
-      "description": "",
-      "language": "TypeScript",
-      "stars": 0,
-      "archived": false,
-      "topics": [],
-      "homepage": null,
-      "url": "https://github.com/r-utkarsh/revenant",
-      "created_at": "2026-11-23T05:21:50Z",
-      "pushed_at": "2026-11-23T05:22:11Z",
-      "slug": "revenant"
     },
     {
       "name": "redditgame",
@@ -261,32 +287,6 @@
       "created_at": "2026-11-19T03:46:59Z",
       "pushed_at": "2026-11-21T11:45:54Z",
       "slug": "pitchroast-live"
-    },
-    {
-      "name": "interviewPrepPlatform",
-      "description": "",
-      "language": "Java",
-      "stars": 0,
-      "archived": false,
-      "topics": [],
-      "homepage": null,
-      "url": "https://github.com/r-utkarsh/interviewPrepPlatform",
-      "created_at": "2026-11-02T15:07:57Z",
-      "pushed_at": "2026-11-12T18:31:55Z",
-      "slug": "interviewprepplatform"
-    },
-    {
-      "name": "bookwell",
-      "description": "",
-      "language": "Java",
-      "stars": 0,
-      "archived": false,
-      "topics": [],
-      "homepage": "https://bookwell-ruddy.vercel.app",
-      "url": "https://github.com/r-utkarsh/bookwell",
-      "created_at": "2026-10-30T09:27:07Z",
-      "pushed_at": "2026-11-09T17:26:34Z",
-      "slug": "bookwell"
     },
     {
       "name": "r-utkarsh",
@@ -390,8 +390,8 @@
   ],
   "contributions": {
     "username": "r-utkarsh",
-    "total": 643,
-    "updated_at": "2026-11-30T09:54:45.326Z",
+    "total": 681,
+    "updated_at": "2026-12-01T17:26:44.906Z",
     "days": [
       {
         "date": "2025-11-30",
@@ -1561,7 +1561,7 @@
       {
         "date": "2026-07-21",
         "count": 11,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-07-22",
@@ -1676,7 +1676,7 @@
       {
         "date": "2026-08-13",
         "count": 19,
-        "level": 4
+        "level": 3
       },
       {
         "date": "2026-08-14",
@@ -1686,7 +1686,7 @@
       {
         "date": "2026-08-15",
         "count": 6,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-08-16",
@@ -1721,7 +1721,7 @@
       {
         "date": "2026-08-22",
         "count": 6,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-08-23",
@@ -1821,12 +1821,12 @@
       {
         "date": "2026-09-11",
         "count": 12,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-09-12",
         "count": 6,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-09-13",
@@ -1901,7 +1901,7 @@
       {
         "date": "2026-09-27",
         "count": 6,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-09-28",
@@ -1991,7 +1991,7 @@
       {
         "date": "2026-10-15",
         "count": 12,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-10-16",
@@ -2026,7 +2026,7 @@
       {
         "date": "2026-10-22",
         "count": 6,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-10-23",
@@ -2036,7 +2036,7 @@
       {
         "date": "2026-10-24",
         "count": 18,
-        "level": 4
+        "level": 3
       },
       {
         "date": "2026-10-25",
@@ -2071,7 +2071,7 @@
       {
         "date": "2026-10-31",
         "count": 16,
-        "level": 4
+        "level": 3
       },
       {
         "date": "2026-11-01",
@@ -2096,12 +2096,12 @@
       {
         "date": "2026-11-05",
         "count": 6,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-11-06",
         "count": 6,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-11-07",
@@ -2131,7 +2131,7 @@
       {
         "date": "2026-11-12",
         "count": 6,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-11-13",
@@ -2185,13 +2185,13 @@
       },
       {
         "date": "2026-11-23",
-        "count": 20,
+        "count": 27,
         "level": 4
       },
       {
         "date": "2026-11-24",
-        "count": 4,
-        "level": 1
+        "count": 20,
+        "level": 3
       },
       {
         "date": "2026-11-25",
@@ -2222,6 +2222,11 @@
         "date": "2026-11-30",
         "count": 4,
         "level": 1
+      },
+      {
+        "date": "2026-12-01",
+        "count": 15,
+        "level": 3
       }
     ]
   },
@@ -2279,11 +2284,11 @@
     }
   ],
   "last_push": {
-    "repo": "r-utkarsh/Leetcode-Submissions",
-    "at": "2026-11-27T04:36:39Z",
-    "branch": "main",
-    "url": "https://github.com/r-utkarsh/Leetcode-Submissions",
-    "updated_at": "2026-11-30T09:54:46.127Z"
+    "repo": "r-utkarsh/revenant",
+    "at": "2026-12-01T08:23:13Z",
+    "branch": "spike/ruffle",
+    "url": "https://github.com/r-utkarsh/revenant",
+    "updated_at": "2026-12-01T17:26:45.759Z"
   },
-  "repos_updated_at": "2026-11-30T09:54:47.149Z"
+  "repos_updated_at": "2026-12-01T17:26:47.638Z"
 }
