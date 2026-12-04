@@ -207,8 +207,21 @@
       "homepage": null,
       "url": "https://github.com/r-utkarsh/Leetcode-Submissions",
       "created_at": "2026-08-10T03:14:21Z",
-      "pushed_at": "2026-12-02T11:04:07Z",
+      "pushed_at": "2026-12-03T12:59:03Z",
       "slug": "leetcode-submissions"
+    },
+    {
+      "name": "r-utkarsh.github.io",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "archived": false,
+      "topics": [],
+      "homepage": null,
+      "url": "https://github.com/r-utkarsh/r-utkarsh.github.io",
+      "created_at": "2026-10-15T17:45:14Z",
+      "pushed_at": "2026-12-02T22:46:14Z",
+      "slug": "r-utkarsh.github.io"
     },
     {
       "name": "revenant",
@@ -222,19 +235,6 @@
       "created_at": "2026-11-23T05:21:50Z",
       "pushed_at": "2026-12-01T19:44:53Z",
       "slug": "revenant"
-    },
-    {
-      "name": "r-utkarsh.github.io",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 0,
-      "archived": false,
-      "topics": [],
-      "homepage": null,
-      "url": "https://github.com/r-utkarsh/r-utkarsh.github.io",
-      "created_at": "2026-10-15T17:45:14Z",
-      "pushed_at": "2026-12-01T17:26:48Z",
-      "slug": "r-utkarsh.github.io"
     },
     {
       "name": "bookwell",
@@ -390,8 +390,8 @@
   ],
   "contributions": {
     "username": "r-utkarsh",
-    "total": 694,
-    "updated_at": "2026-12-02T22:46:11.849Z",
+    "total": 697,
+    "updated_at": "2026-12-04T02:01:18.714Z",
     "days": [
       {
         "date": "2025-11-30",
@@ -2232,6 +2232,16 @@
         "date": "2026-12-02",
         "count": 6,
         "level": 1
+      },
+      {
+        "date": "2026-12-03",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-12-04",
+        "count": 0,
+        "level": 0
       }
     ]
   },
@@ -2289,11 +2299,11 @@
     }
   ],
   "last_push": {
-    "repo": "r-utkarsh/revenant",
-    "at": "2026-12-01T19:44:55Z",
+    "repo": "r-utkarsh/Leetcode-Submissions",
+    "at": "2026-12-02T11:04:03Z",
     "branch": "main",
-    "url": "https://github.com/r-utkarsh/revenant",
-    "updated_at": "2026-12-02T22:46:12.541Z"
+    "url": "https://github.com/r-utkarsh/Leetcode-Submissions",
+    "updated_at": "2026-12-04T02:01:19.449Z"
   },
-  "repos_updated_at": "2026-12-02T22:46:13.483Z"
+  "repos_updated_at": "2026-12-04T02:01:20.325Z"
 }
