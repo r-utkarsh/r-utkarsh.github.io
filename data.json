@@ -198,19 +198,6 @@
   ],
   "repos": [
     {
-      "name": "r-utkarsh.github.io",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 0,
-      "archived": false,
-      "topics": [],
-      "homepage": null,
-      "url": "https://github.com/r-utkarsh/r-utkarsh.github.io",
-      "created_at": "2026-10-15T17:45:14Z",
-      "pushed_at": "2026-12-04T02:01:21Z",
-      "slug": "r-utkarsh.github.io"
-    },
-    {
       "name": "Leetcode-Submissions",
       "description": "Solutions and analysis for 350+ LeetCode problems in Java and C++",
       "language": "Java",
@@ -220,8 +207,21 @@
       "homepage": null,
       "url": "https://github.com/r-utkarsh/Leetcode-Submissions",
       "created_at": "2026-08-10T03:14:21Z",
-      "pushed_at": "2026-12-03T12:59:03Z",
+      "pushed_at": "2026-12-06T06:39:48Z",
       "slug": "leetcode-submissions"
+    },
+    {
+      "name": "r-utkarsh.github.io",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "archived": false,
+      "topics": [],
+      "homepage": null,
+      "url": "https://github.com/r-utkarsh/r-utkarsh.github.io",
+      "created_at": "2026-10-15T17:45:14Z",
+      "pushed_at": "2026-12-05T09:08:16Z",
+      "slug": "r-utkarsh.github.io"
     },
     {
       "name": "revenant",
@@ -390,44 +390,9 @@
   ],
   "contributions": {
     "username": "r-utkarsh",
-    "total": 697,
-    "updated_at": "2026-12-05T09:08:13.059Z",
+    "total": 705,
+    "updated_at": "2026-12-06T08:54:48.455Z",
     "days": [
-      {
-        "date": "2025-11-30",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-01",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-12-07",
         "count": 0,
@@ -2245,8 +2210,13 @@
       },
       {
         "date": "2026-12-05",
-        "count": 0,
-        "level": 0
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-12-06",
+        "count": 4,
+        "level": 1
       }
     ]
   },
@@ -2305,10 +2275,10 @@
   ],
   "last_push": {
     "repo": "r-utkarsh/Leetcode-Submissions",
-    "at": "2026-12-03T12:59:00Z",
+    "at": "2026-12-05T15:06:51Z",
     "branch": "main",
     "url": "https://github.com/r-utkarsh/Leetcode-Submissions",
-    "updated_at": "2026-12-05T09:08:13.708Z"
+    "updated_at": "2026-12-06T08:54:49.181Z"
   },
-  "repos_updated_at": "2026-12-05T09:08:14.487Z"
+  "repos_updated_at": "2026-12-06T08:54:50.008Z"
 }
